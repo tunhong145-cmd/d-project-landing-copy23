@@ -274,11 +274,3 @@ footer span {
   background: linear-gradient(#fff, #e8f6ee);
   box-shadow: inset 0 0 0 1px #fff, 0 2px 5px #12443212;
 }
-.service-note {
-  padding: 0 6cqw max(18px, env(safe-area-inset-bottom));
-  font-size: 12px;
-  line-height: 1.65;
-  color: var(--muted);
-  text-align: center;
-  text-wrap: balance;
-}

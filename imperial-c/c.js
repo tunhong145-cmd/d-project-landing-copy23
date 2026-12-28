@@ -297,7 +297,6 @@
 
   function view(id){
     for(const s of all('.view')) s.hidden=s.id!==id;
-    $('#disclosure').hidden=id==='calculator';
     window.scrollTo(0,0);
     const active = $('#'+id);
     active.tabIndex=-1;
