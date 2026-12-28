@@ -195,9 +195,8 @@
   else if(fromStorage) range.value=fromStorage.mid;
   if(IS_LOCAL_PREVIEW){
     document.title+=' · 本機預覽';
-    $('#form-caption').textContent='本機預覽，請使用測試資料。';
+    $('#form-caption').textContent='本機預覽，請使用測試資料，資料不會送出。';
     $('#received').textContent='本機預覽・尚未實際送出';
-    $('#privacy').textContent='本機預覽，資料不會送出。';
     lineButton.removeAttribute('href');
     lineButton.setAttribute('role','button');
     lineButton.tabIndex=0;
